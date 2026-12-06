@@ -76,6 +76,17 @@ export function formatUpdateDate(iso: string): string {
 
 export const UPDATES: UpdateRelease[] = [
   {
+    date: "2026-12-05",
+    entries: [
+      {
+        kind: "data",
+        title: "Release dates rechecked for upcoming and recent volumes",
+        description:
+          "Eleven volumes now show the publisher's current on-sale month after slipping two to six weeks, and DC Finest Batman Vol. 3 moves to September 2027. Avengers 28, Thunderbolts 5 and Deadpool Modern Era 3 also have their finished covers.",
+      },
+    ],
+  },
+  {
     date: "2026-10-25",
     entries: [
       {
