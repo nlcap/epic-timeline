@@ -787,7 +787,7 @@ export const MODERN_MARVEL_ENTRIES: TimelineEntry[] = [
     end: { year: 2016, quarter: 3 },
     issuesCollected: "Superior Carnage Annual (2014); Deadpool vs. Carnage #1-4; AXIS: Carnage #1-3; Nova #26-27; Carnage (vol. 2) #1-10; All-New, All-Different Point One #1 (Carnage Story)",
     yearsCovered: "2014-2016",
-    releaseDate: { year: 2026, month: 9 },
+    releaseDate: { year: 2026, month: 10 },
     writers: "Gerry Conway, Cullen Bunn, Rick Spears, Gerry Duggan",
     pencillers:
       "Mike Perkins, Germán Peralta, Salvador Espin, John Timms, Mike Henderson, Kim Jacinto",
@@ -1017,6 +1017,7 @@ export const MODERN_MARVEL_ENTRIES: TimelineEntry[] = [
     inkers: "Salvador Espin, Walden Wong, Waldon Wong, Sheldon Vella, Joe Pimentel, John McCrea",
     description:
       "A symbiote-infected splinter of Wade Wilson's own psyche breaks loose as \"Evil Deadpool,\" hunting down and absorbing the healing factors of Wolverine's extended family one by one. Deadpool must track down his own murderous doppelganger before the last of his healing powers -- and his sanity -- are gone for good.",
+    coverUrl: "https://images.penguinrandomhouse.com/cover/9781302970925",
     ownershipStatus: "announced",
   },
   {
@@ -1747,7 +1748,7 @@ export const MODERN_MARVEL_ENTRIES: TimelineEntry[] = [
     end: { year: 2022, quarter: 2 },
     issuesCollected: "Ghost-Spider #1-10, Annual #1; King In Black: Gwenom vs. Carnage #1-3; Spider-Gwen: Gwenverse #1-5",
     yearsCovered: "2019-2022",
-    releaseDate: { year: 2026, month: 9 },
+    releaseDate: { year: 2026, month: 10 },
     writers: "Seanan McGuire, Tim Seeley, Vita Ayala",
     pencillers:
       "Ig Guara, Takeshi Miyazawa, Jodi Nishijima, Flaviano Armentaro, Pere Pérez, Rosi Kämpe",

@@ -696,7 +696,7 @@ export const DC_FINEST_ENTRIES: TimelineEntry[] = [
     issuesCollected:
       "Batman #246-261, Detective Comics #430-445, and the never-before-collected five-page Batman story that was included with the Batman model kit released by Aurora in 1974",
     yearsCovered: "1972-1975",
-    releaseDate: { year: 2027, month: 2 },
+    releaseDate: { year: 2027, month: 9 },
     // Split by hand from `creators` -- Wikipedia lists this volume's credits
     // as "TBC", so the names carried over from Nick's own sheet.
     writers:
@@ -721,7 +721,7 @@ export const DC_FINEST_ENTRIES: TimelineEntry[] = [
     end: { year: 1980, quarter: 2 },
     issuesCollected: "Batman #307–324; Detective Comics #482–490; DC Special Series #21; and The Brave and the Bold #159",
     yearsCovered: "1979-1980",
-    releaseDate: { year: 2026, month: 11 },
+    releaseDate: { year: 2026, month: 12 },
     writers:
       "Len Wein, Dennis \"Denny\" O'Neil, Cary Burkett, J.M. DeMatteis, Steve Englehart, Jim Starlin",
     pencillers:
@@ -1240,7 +1240,7 @@ export const DC_FINEST_ENTRIES: TimelineEntry[] = [
     end: { year: 1986, quarter: 4 },
     issuesCollected: "Legends #1–3; Infinity Inc. #34-36; Hawkman #5-6; Secret Origins #10, Crisis on Infinite Earths #12, Batman #401; Detective Comics #568; Justice League of America #258; Green Lantern Corps #207-208; The Fury of Firestorm #55–56; Blue Beetle #9; Cosmic Boy #1–2; Booster Gold #13",
     yearsCovered: "1986",
-    releaseDate: { year: 2026, month: 11 },
+    releaseDate: { year: 2026, month: 12 },
     writers:
       "John Ostrander, Len Wein, Dann Thomas, Roy Thomas, Paul Levitz, Tony Isabella, Steve Englehart, Mike W. Barr, Dan Mishkin, Alan Moore, George Pérez, Marv Wolfman, Barbara Kesel, Joey Cavalieri, J.M. DeMatteis, Dan Jurgens",
     pencillers:
@@ -1504,7 +1504,7 @@ export const DC_FINEST_ENTRIES: TimelineEntry[] = [
     end: { year: 1987, quarter: 4 },
     issuesCollected: "Secret Origins #7; Action Comics #589; Green Lantern #201–205; Tales of the Green Lantern Corps Annual #2; Green Lantern Corps #206–219; and Green Lantern Annual #3.",
     yearsCovered: "1986-1987",
-    releaseDate: { year: 2026, month: 9 },
+    releaseDate: { year: 2026, month: 10 },
     writers:
       "Steve Englehart, Alan Moore, John Byrne, Roy Thomas, Michael Carlin, Kurt Busiek, Richard Bruning, Joey Cavalieri, Mindy Newell, Paul Kupperberg",
     pencillers:
@@ -2384,7 +2384,7 @@ export const DC_FINEST_ENTRIES: TimelineEntry[] = [
     issuesCollected:
       "Superman’s Pal, Jimmy Olsen #163 and Superman’s Girl Friend, Lois Lane #136-137; and stories from Superman #271, #275, #279, #282, and #286-287; Action Comics #436, #438, #440-441, #461-462, #465, #467-468, #472, and #475; and Superman Family #164, #166-167, #169-170, #172-173, #175-176, #178-179, and #181-186",
     yearsCovered: "1974-1977",
-    releaseDate: { year: 2027, month: 3 },
+    releaseDate: { year: 2027, month: 4 },
     writers:
       "Cary Bates, Leo Dorfman, Bob Toomey, Jack C. Harris, Paul Kupperberg, Gerry Conway, Tom DeFalco, Bill Kunkel, E. Nelson Bridwell, Elliot S. Maggin, Martin Pasko, Bill Dennehy, Bob Rozakis, Jane Aruns, John Warner",
     pencillers:
@@ -2583,7 +2583,7 @@ export const DC_FINEST_ENTRIES: TimelineEntry[] = [
     end: { year: 1977, quarter: 4 },
     issuesCollected: "Weird Western Tales #18-43, Jonah Hex #1-7, and a never-before-reprinted Jonah Hex parody story from The Amazing World of DC Comics #13.",
     yearsCovered: "1973-1977",
-    releaseDate: { year: 2026, month: 12 },
+    releaseDate: { year: 2027, month: 1 },
     writers:
       "Michael Fleisher, John Albano, Arnold Drake, Cary Bates, E. Nelson Bridwell, Sergio Aragonés, Steve Skeates",
     pencillers:
@@ -2809,7 +2809,7 @@ export const DC_FINEST_ENTRIES: TimelineEntry[] = [
     issuesCollected:
       "The Question #1-15, Blue Beetle (Charlton) #1-5, Americomics Special #1, Mysterious Suspense #1, Blue Beetle (DC) #4-7, Who’s Who Update ‘87 #4, Who’s Who: The Definitive Directory of the DC Universe #19, and The Charlton Bullseye #1 and #5",
     yearsCovered: "1967-1989",
-    releaseDate: { year: 2027, month: 3 },
+    releaseDate: { year: 2027, month: 4 },
     writers:
       "Dennis \"Denny\" O'Neil, Steve Ditko, D.C. Glanzman, Len Wein, Steve Skeates, Roger Stern, Michael Uslan, Benjamin Smith",
     pencillers: "Denys Cowan, Steve Ditko, Paris Cullins, Alex Toth, Dan Reed",

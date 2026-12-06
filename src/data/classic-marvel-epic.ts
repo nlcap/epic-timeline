@@ -1593,6 +1593,7 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
       "Jon Sibal, Saleem Crawford, Sal Regla, Lary Stucker, Homage Studios, Tom McWeeney, John Dickenson, Norm Rapmund, Marlo Alquiza, Joe Weems, Trevor Scott, Scott Williams, Richard Friend, Will Conrad, Mike Miller, John Tighe, Armando Durruthy, Ed Benes",
     description:
       "",
+    coverUrl: "https://images.penguinrandomhouse.com/cover/9781302972127",
     ownershipStatus: "announced",
   },
   // --- Avengers West Coast ---
@@ -6795,7 +6796,7 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     end: { year: 1995, quarter: 3 },
     issuesCollected: "Silver Surfer (vol. 3) #93–110; material from Cosmic Powers Unlimited (1995) #1",
     yearsCovered: "1994-1995",
-    releaseDate: { year: 2027, month: 1 },
+    releaseDate: { year: 2027, month: 2 },
     writers: "Ron Marz, Mike Lackey, Michael Jan Friedman, Glenn Greenberg",
     pencillers:
       "Tom Grindberg, Jim Hall, Bart Sears, Scot Eaton, Joe Phillips, Tom Morgan, Scott Benefiel, Steve Carr, John Buscema",
@@ -7367,6 +7368,7 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     inkers: "Al Vey, Sean Parsons, Udon Studios, Jim Royal, Scott Koblish",
     description:
       "",
+    coverUrl: "https://images.penguinrandomhouse.com/cover/9781302971892",
     ownershipStatus: "announced",
   },
   // --- Venom ---
@@ -7941,7 +7943,7 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     end: { year: 1987, quarter: 3 },
     issuesCollected: "X-Factor #10-20, Annual #2; Thor #373-374, 377–378; Power Pack #27; Incredible Hulk #336-337",
     yearsCovered: "1986-1987",
-    releaseDate: { year: 2026, month: 11 },
+    releaseDate: { year: 2026, month: 12 },
     writers: "Louise Simonson, Walter \"Walt\" Simonson, Peter David, Jo Duffy",
     pencillers:
       "Walter \"Walt\" Simonson, Sal Buscema, Todd McFarlane, Jon Bogdanove, Marc Silvestri, David Mazzucchelli, June Brigman, Tom Grindberg",
@@ -8525,7 +8527,7 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     end: { year: 1988, quarter: 2 },
     issuesCollected: "Uncanny X-Men #220-234, Annual #11-12; Best of Marvel Comics 1987",
     yearsCovered: "1987-1988",
-    releaseDate: { year: 2027, month: 1 },
+    releaseDate: { year: 2027, month: 2 },
     writers: "Chris Claremont, Tom DeFalco, Mark Gruenwald",
     pencillers:
       "Marc Silvestri, Rick Leonardi, Arthur Adams, Alan Davis, Kerry Gammill, Ron Lim, Marshall Rogers",
