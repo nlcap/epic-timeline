@@ -666,7 +666,7 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     number: "13",
     title: "Nothing Can Stop The Juggernaut",
     start: { year: 1981, quarter: 4 },
-    end: { year: 1983, quarter: 1 },
+    end: { year: 1983, quarter: 2 },
     issuesCollected: "Amazing Spider-Man #224-241, Annual #16",
     yearsCovered: "1981-1983",
     releaseDate: { year: 2026, month: 6 },
@@ -681,11 +681,29 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
   },
   {
     kind: "volume",
+    id: "the-amazing-spider-man-14",
+    lineId: "the-amazing-spider-man",
+    number: "14",
+    title: "The Hatred Of The Hobgoblin",
+    start: { year: 1983, quarter: 3 },
+    end: { year: 1984, quarter: 4 },
+    issuesCollected: "Amazing Spider-Man #242–258, Annual #17; Peter Parker, The Spectacular Spider-Man #85",
+    yearsCovered: "1983-1984",
+    releaseDate: { year: 2027, month: 9 },
+    writers: "Roger Stern, Tom DeFalco, Bill Mantlo",
+    pencillers: "John Romita Jr., Ron Frenz, Rick Leonardi, Ed Hannigan, Al Milgrom",
+    inkers:
+      "Kevin Dzuban, Dave Simons, Klaus Janson, Dan Green, John Romita Sr., Brett Breeding, Terry Austin, Bill Anderson, Joe Rubinstein, Jim Mooney",
+    description: "TBA",
+    ownershipStatus: "announced",
+  },
+  {
+    kind: "volume",
     id: "the-amazing-spider-man-15",
     lineId: "the-amazing-spider-man",
     number: "15",
     title: "Ghosts Of The Past",
-    start: { year: 1984, quarter: 4 },
+    start: { year: 1985, quarter: 1 },
     end: { year: 1986, quarter: 1 },
     issuesCollected: "Amazing Spider-Man #259–272, Annual #18–19; Web of Spider-Man #1, 6",
     yearsCovered: "1984-1986",
@@ -3103,6 +3121,26 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
   },
   {
     kind: "volume",
+    id: "defenders-4",
+    lineId: "defenders",
+    number: "4",
+    title: "Xenogenesis",
+    start: { year: 1976, quarter: 4 },
+    end: { year: 1978, quarter: 4 },
+    issuesCollected: "Defenders #42-65",
+    yearsCovered: "1976-1978",
+    releaseDate: { year: 2027, month: 7 },
+    writers:
+      "Gerry Conway, Roger Slifer, David Kraft, John Warner, Don McGregor, Naomi Basner, Scott Edelman, Chris Claremont, Ed Hannigan",
+    pencillers:
+      "Keith Giffen, Dave Cockrum, Michael Golden, Sandy Plunkett, Juan Ortiz, Carmine Infantino, George Tuska, Ed Hannigan, Sal Buscema, Don Perlin",
+    inkers:
+      "Klaus Janson, Dan Green, Mike Royer, Keith Giffen, John Tartaglione, Dave Cockrum, Chic Stone, Terry Austin, Tony Salmons, Bob McLeod, Bruce Patterson, Bob Lubbers, Jim Mooney, Don Perlin",
+    description: "TBA",
+    ownershipStatus: "announced",
+  },
+  {
+    kind: "volume",
     id: "defenders-6",
     lineId: "defenders",
     number: "6",
@@ -3222,6 +3260,26 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     coverUrl: "https://m.media-amazon.com/images/I/910NNT3FpWL._SL1500_.jpg",
     ownershipStatus: "announced",
   },
+  {
+    kind: "volume",
+    id: "doctor-doom-4",
+    lineId: "doctor-doom",
+    number: "4",
+    title: "If This Be Doomsday",
+    start: { year: 1978, quarter: 3 },
+    end: { year: 1983, quarter: 4 },
+    issuesCollected: "Fantastic Four #196-200, 236, 246-247, 258-260; Uncanny X-Men #145-147; Dazzler #3-4; Iron Man #149-150; material from Fantastic Four Annual #15",
+    yearsCovered: "1978-1983",
+    releaseDate: { year: 2027, month: 8 },
+    writers:
+      "Marv Wolfman, John Byrne, Stan Lee, Chris Claremont, Tom DeFalco, David Michelinie, Bob Layton, Doug Moench",
+    pencillers:
+      "Keith Pollard, John Byrne, Jack Kirby, Dave Cockrum, John Romita Jr., Alan Kupperberg, Frank Springer, Tom Sutton",
+    inkers:
+      "Pablo Marcos, Joe Sinnott, John Byrne, Chic Stone, Dick Ayers, Al Milgrom, George Bell, Sol Brodsky, Vince Colletta, Frank Giacoia, Joe Rubinstein, Danny Bulanadi, Armando Gil, Bob Layton, Tom Sutton",
+    description: "TBA",
+    ownershipStatus: "announced",
+  },
   // --- Doctor Strange ---
   {
     kind: "volume",
@@ -3314,7 +3372,7 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     number: "5",
     title: "The Reality War",
     start: { year: 1978, quarter: 2 },
-    end: { year: 1982, quarter: 2 },
+    end: { year: 1982, quarter: 1 },
     issuesCollected: "Doctor Strange (vol. 2) #29-51; Man-Thing #4; material from Chamber of Chills #3-4 (1973); Defenders #53 (1977)",
     yearsCovered: "1978-1982",
     releaseDate: { year: 2022, month: 2 },
@@ -3327,6 +3385,25 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     description:
       "Roger Stern and Chris Claremont pit Doctor Strange against Nightmare, D'Spayre, and the Dream Weaver in a war fought across the landscape of the subconscious.",
     coverUrl: "https://m.media-amazon.com/images/I/91vspXk7YxL._SL1500_.jpg",
+    ownershipStatus: "announced",
+  },
+  {
+    kind: "volume",
+    id: "doctor-strange-6",
+    lineId: "doctor-strange",
+    number: "6",
+    title: "Into the Dark Dimension",
+    start: { year: 1982, quarter: 2 },
+    end: { year: 1985, quarter: 4 },
+    issuesCollected: "Doctor Strange (vol. 2) #52-73",
+    yearsCovered: "1982-1985",
+    releaseDate: { year: 2027, month: 9 },
+    writers: "Roger Stern, J.M. DeMatteis, Carl Potts, Ann Nocenti",
+    pencillers:
+      "Marshall Rogers, Paul Smith, Brent Anderson, Michael Golden, Kevin Nowlan, Dan Green, Steve Leialoha, Carl Potts, Tony Salmons, Bret Blevins",
+    inkers:
+      "Terry Austin, Joe Rubinstein, Rick Magyar, Steve Leialoha, Carl Potts, Tony Salmons, Paul Smith",
+    description: "TBA",
     ownershipStatus: "announced",
   },
   {
@@ -4108,6 +4185,26 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     description:
       "",
     coverUrl: "https://m.media-amazon.com/images/I/91KItekal6L._SL1500_.jpg",
+    ownershipStatus: "announced",
+  },
+  {
+    kind: "volume",
+    id: "fantastic-four-27",
+    lineId: "fantastic-four",
+    number: "27",
+    title: "Heroes Return",
+    start: { year: 1998, quarter: 1 },
+    end: { year: 1998, quarter: 3 },
+    issuesCollected: "Heroes Reborn: The Return #1-4; Fantastic Four (vol. 3) #1-9, 1/2; Uncanny X-Men/Fantastic Four Annual '98; X-Men/Doctor Doom Annual '98",
+    yearsCovered: "1997-1998",
+    releaseDate: { year: 2027, month: 8 },
+    writers:
+      "Peter David, Scott Lobdell, Chris Claremont, José Ladrönn, Ralph Macchio, Joe Casey, Jorge Gonzalez",
+    pencillers:
+      "Salvador Larroca, Alan Davis, José Ladrönn, Ron Lim, Paul Pelletier, Leo Fernandez, Aaron Lopresti",
+    inkers:
+      "Art Thibert, Bud LaRosa, Margeaux Pepoy, Mark Prudeaux, Scott Hanna, Mark Farmer, Juan Vlasco, Jon Sibal, Keith Champagne, Rob Leigh, Ray McCarthy, Jaime Mendoza",
+    description: "TBA",
     ownershipStatus: "announced",
   },
   // --- Generation X ---
@@ -7252,9 +7349,9 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     number: "13",
     title: "The Surtur War",
     start: { year: 1983, quarter: 3 },
-    end: { year: 1984, quarter: 2 },
+    end: { year: 1985, quarter: 2 },
     issuesCollected: "Thor #337–356",
-    yearsCovered: "1983-1984",
+    yearsCovered: "1983-1985",
     releaseDate: { year: 2026, month: 3 },
     writers: "Walter \"Walt\" Simonson, Bob Harras",
     pencillers: "Walter \"Walt\" Simonson, Sal Buscema, Jackson Guice",
@@ -7262,6 +7359,25 @@ export const CLASSIC_MARVEL_ENTRIES: TimelineEntry[] = [
     description:
       "",
     coverUrl: "https://m.media-amazon.com/images/I/81irVHSFtoL._SL1500_.jpg",
+    ownershipStatus: "announced",
+  },
+  {
+    kind: "volume",
+    id: "thor-14",
+    lineId: "thor",
+    number: "14",
+    title: "Into the Valley of Death",
+    start: { year: 1985, quarter: 3 },
+    end: { year: 1986, quarter: 2 },
+    issuesCollected: "Thor #357-366, Annual #12-13; Balder the Brave #1-4; Marvel Graphic Novel #15: The Raven Banner; material from Marvel Fanfare #13",
+    yearsCovered: "1984-1986",
+    releaseDate: { year: 2027, month: 8 },
+    writers: "Walter \"Walt\" Simonson, Alan Zelenetz, Peter Gillis",
+    pencillers:
+      "Walter \"Walt\" Simonson, Bob Budiansky, Richard Howell, John Buscema, Sal Buscema, Charles Vess",
+    inkers:
+      "Walter \"Walt\" Simonson, Mike Gustovich, Sam de la Rosa, John Buscema, Sal Buscema, Charles Vess",
+    description: "TBA",
     ownershipStatus: "announced",
   },
   {

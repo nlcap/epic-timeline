@@ -222,6 +222,33 @@ export const ULTIMATE_ENTRIES: TimelineEntry[] = [
     coverUrl: "https://m.media-amazon.com/images/I/81XqbRPSgFL._SL1500_.jpg",
     ownershipStatus: "announced",
   },
+  {
+    kind: "gap",
+    id: "ult-gap-2",
+    lineId: "the-ultimates",
+    gapType: "publication",
+    start: { year: 2005, quarter: 4 },
+    end: { year: 2007, quarter: 4 },
+    label: "No issues published in this window",
+  },
+  {
+    kind: "volume",
+    id: "ult-3",
+    lineId: "the-ultimates",
+    number: "3",
+    title: "The Next Generation",
+    start: { year: 2008, quarter: 1 },
+    end: { year: 2010, quarter: 4 },
+    issuesCollected: "Ultimates Annual #2; Ultimates 3 #1-5; Ultimate Avengers #1-6; Ultimate Avengers 2 #1-6",
+    yearsCovered: "2006-2010",
+    releaseDate: { year: 2027, month: 9 },
+    writers: "Charlie Huston, Jeph Loeb, Mark Millar",
+    pencillers: "Mike Deodato Jr., Ryan Sook, Joe Madureira, Carlos Pacheco, Leinil Yu",
+    inkers:
+      "Joe Pimentel, Wade von Grawbadger, Scott Koblish, Joe Madureira, Danny Miki, Dexter Vines, Crimelab Studios, Allen Martinez, Victor Olazaba, Tom Palmer, Gerry Alanguilan, Jason Paz, Edgar Tadeo, Jeff Huet",
+    description: "TBA",
+    ownershipStatus: "announced",
+  },
 
   // --- Ultimate Fantastic Four ---
   {
