@@ -76,6 +76,17 @@ export function formatUpdateDate(iso: string): string {
 
 export const UPDATES: UpdateRelease[] = [
   {
+    date: "2026-12-17",
+    entries: [
+      {
+        kind: "data",
+        title: "Thirteen new volumes for summer 2027",
+        description:
+          "Volumes solicited for July-September 2027 -- including Amazing Spider-Man 14, Thor 14, Fantastic Four 27 and Ultimates 3 -- are now on the Epic Collection, Modern Era and Ultimate timelines, credited issue by issue. Covers and descriptions will follow once the publisher posts them.",
+      },
+    ],
+  },
+  {
     date: "2026-12-05",
     entries: [
       {
